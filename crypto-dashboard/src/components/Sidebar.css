@@ -1,0 +1,25 @@
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+
+/* DARK MODE */
+body[data-theme="dark"] .sidebar {
+  background: #1f1f1f;
+  color: white;
+}
+
+/* LIGHT MODE */
+body[data-theme="light"] .sidebar {
+  background: #ffffff;
+  color: black;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}

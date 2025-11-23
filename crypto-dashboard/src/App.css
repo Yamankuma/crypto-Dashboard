@@ -1,0 +1,100 @@
+/* Root reset */
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/* =========================================
+   DARK / LIGHT THEME SWITCH
+   ========================================= */
+
+/* DARK MODE */
+body[data-theme="dark"] {
+  background: #1e1e1e;
+  color: white;
+}
+
+/* LIGHT MODE */
+body[data-theme="light"] {
+  background: #f5f5f5;
+  color: black;
+}
+
+/* ========== SIDEBAR ========== */
+body[data-theme="dark"] .sidebar {
+  background: #1f1f1f;
+  color: white;
+}
+
+body[data-theme="light"] .sidebar {
+  background: #ffffff;
+  color: black;
+}
+
+/* ========== HEADER ========== */
+body[data-theme="dark"] .header {
+  background: #2b2b2b;
+  color: white;
+}
+
+body[data-theme="light"] .header {
+  background: #ffffff;
+  color: black;
+}
+
+/* ========== CARDS + BOXES ========== */
+body[data-theme="dark"] .table-card,
+body[data-theme="dark"] .multi-chart-box,
+body[data-theme="dark"] .coin-stats-card,
+body[data-theme="dark"] .chart-container,
+body[data-theme="dark"] .stats-container {
+  background: #2b2b2b !important;
+  color: white !important;
+  box-shadow: none;
+}
+
+body[data-theme="light"] .table-card,
+body[data-theme="light"] .multi-chart-box,
+body[data-theme="light"] .coin-stats-card,
+body[data-theme="light"] .chart-container,
+body[data-theme="light"] .stats-container {
+  background: #ffffff !important;
+  color: black !important;
+  box-shadow: 0px 0px 10px #ccc;
+}
+
+/* ========== TABLE TEXT ========== */
+body[data-theme="dark"] .crypto-table th,
+body[data-theme="dark"] .crypto-table td {
+  color: white !important;
+}
+
+body[data-theme="light"] .crypto-table th,
+body[data-theme="light"] .crypto-table td {
+  color: black !important;
+}
+
+/* ========== CHART TITLE ========== */
+.chart-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* Remove unwanted Vite template styles */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+

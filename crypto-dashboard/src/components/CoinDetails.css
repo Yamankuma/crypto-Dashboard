@@ -1,0 +1,82 @@
+.coin-page {
+  margin-left: 220px;
+  padding: 20px;
+  color: white;
+}
+
+.coin-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.coin-header img {
+  width: 60px;
+}
+
+.coin-description {
+  margin: 20px 0;
+  max-width: 700px;
+  opacity: 0.8;
+}
+
+.coin-stats-card {
+  background: #2b2b2b;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 350px;
+}
+.coin-page {
+  margin-left: 220px;
+  padding: 20px;
+  color: white;
+}
+
+.coin-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.coin-header img {
+  width: 60px;
+}
+
+.coin-description {
+  max-width: 600px;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+.days-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.days-buttons button {
+  background: #1f1f1f;
+  border: 1px solid #333;
+  color: white;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.days-buttons button:hover {
+  background: #00bfff;
+}
+
+.chart-wrapper {
+  background: #2b2b2b;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.coin-stats-card {
+  background: #2b2b2b;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 350px;
+}

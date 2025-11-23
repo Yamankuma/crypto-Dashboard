@@ -1,0 +1,23 @@
+/* .content {
+  margin-left: 220px;
+  padding: 20px;
+  color: white;
+} */
+.content {
+  margin-left: 260px;
+  margin-top: 180px;
+  padding: 20px;
+}
+
+/* DARK MODE */
+body[data-theme="dark"] .content {
+  background: #1e1e1e !important;
+  color: white !important;
+}
+
+/* LIGHT MODE */
+body[data-theme="light"] .content {
+  background: #ffffff !important;
+  color: black !important;
+}
+

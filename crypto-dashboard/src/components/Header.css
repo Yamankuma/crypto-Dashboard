@@ -1,0 +1,20 @@
+.header {
+  padding: 10px;
+  margin-left: 260px;
+  position: fixed;
+  top: 0;
+  width: calc(100% - 270px);
+  z-index: 10;
+}
+
+/* DARK MODE */
+body[data-theme="dark"] .header {
+  background: #2b2b2b;
+  color: white;
+}
+
+/* LIGHT MODE */
+body[data-theme="light"] .header {
+  background: #ffffff;
+  color: black;
+}

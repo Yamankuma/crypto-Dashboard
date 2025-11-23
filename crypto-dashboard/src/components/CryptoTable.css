@@ -1,0 +1,151 @@
+.table-card {
+  background: #2b2b2b;
+  padding: 20px;
+  margin-top: 30px;
+  border-radius: 12px;
+}
+
+.table-title {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.crypto-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: white;
+}
+
+/* HEADER */
+.crypto-table th {
+  padding: 10px;
+  background: #1f1f1f;
+  text-align: left;
+}
+
+/* ALIGN FAV + RANK IN BOTH th & td */
+
+/* TABLE ROWS */
+.crypto-table td {
+  padding: 10px;
+  border-bottom: 1px solid #3c3c3c;
+}
+
+/* FIX ROW HEIGHT */
+.crypto-table tr {
+  height: 55px;
+}
+
+/* COIN INFO */
+.coin-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.coin-info img {
+  width: 24px;
+}
+
+/* FAVORITE BUTTON */
+.fav-btn {
+  cursor: pointer;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SEARCH BAR */
+.search-bar {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  margin-bottom: 15px;
+  outline: none;
+}
+
+/* PAGINATION */
+.pagination {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.pagination button {
+  background: #1f1f1f;
+  border: 1px solid #333;
+  color: white;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.pagination button:hover {
+  background: #00bfff;
+}
+
+.active-page {
+  background: #00bfff;
+  color: black;
+  font-weight: bold;
+}
+/* ❤️ column */
+.crypto-table th:first-child,
+.crypto-table td:first-child {
+  
+  height: 55px;
+  text-align: center;
+}
+
+/* # column */
+.crypto-table th:nth-child(2),
+.crypto-table td:nth-child(2) {
+  
+  height: -1px;
+  text-align: center;
+}
+
+/* COIN column */
+.crypto-table th:nth-child(3),
+.crypto-table td:nth-child(3) {
+  width: 250px;  /* adjust this if needed */
+  height: 61.75px;
+}
+/* Highlight favorite rows ❤️ */
+.favorite-row {
+  background: rgba(255, 215, 0, 0.08); /* soft gold */
+  transition: background 0.3s ease;
+}
+
+.favorite-row:hover {
+  background: rgba(255, 215, 0, 0.15); /* little stronger on hover */
+}
+body[data-theme="dark"] .favorite-row {
+  background: rgba(255, 215, 0, 0.15);
+}
+
+.sort-buttons button {
+  padding: 6px 12px;
+  margin: 4px;
+  cursor: pointer;
+  border: 1px solid #444;
+  background: #222;
+  color: #fff;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+.sort-buttons button:hover {
+  background: #333;
+}
+
+/* Active Sorted Button Highlight */
+.active-sort {
+  background: #00c853 !important; /* green */
+  color: black !important;
+  font-weight: bold;
+  border-color: #00e676;
+}
